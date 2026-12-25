@@ -44,8 +44,8 @@ dependencies = [
 # (scanning, parsing, matching, storage, theme, colour) still install and run; only
 # frame decode/render need it.
 media = [
-  "torch==2.15.0",
-  "torchcodec==0.17.0",
+  "torch==2.16.0",
+  "torchcodec==1.0.0",
 ]
 # ── Windows desktop app ──────────────────────────────────────────────────────
 # The notification-area (tray) icon of `python -m annie.desktop`, which the Windows
